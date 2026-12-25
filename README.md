@@ -32,7 +32,7 @@ flowchart LR
 
 - [Case study](docs/case-study.md): findings, confidence levels, scope deviations and analyst disposition.
 - [Evidence notes](docs/evidence-notes.md): explains the original report, archived screenshot collection and confidentiality limitations.
-- [Evidence inventory](docs/evidence-index.json): original file paths and Git blob identifiers for traceability. The inventory is for reproducibility, not for pursuing external leads.
+- [Evidence inventory](docs/evidence-index.json): current file paths and Git blob identifiers for traceability; one original screenshot is replaced by a clearly labelled marker. The inventory is for reproducibility, not for pursuing external leads.
 - [Structured findings](docs/findings.json): a machine-readable mapping of assessment IDs to evidence.
 
 This repository is documentation-led. It does not automate reconnaissance, identify individuals or access restricted material or claim security monitoring of real organisations. The documentation verifier is offline and checks evidence completeness, local references and integrity metadata, not the live security of the historical domain.

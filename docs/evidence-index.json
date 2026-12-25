@@ -132,10 +132,10 @@
     {
       "id": "E13",
       "path": "Recon/Screenshots/13_google_dork_cfg.png",
-      "git_blob_sha": "a2fcc2dfd098ce8d6f070da9a01a376f1746fcf4",
-      "kind": "screenshot",
-      "status": "restricted_historical",
-      "note": "Out-of-scope result; restricted handling recommended"
+      "git_blob_sha": "469c127c86ecb2f6bf48e3070fce1a0e9662fd9d",
+      "kind": "evidence-marker",
+      "status": "redacted_replacement",
+      "note": "Newly generated evidence marker; original screenshot withheld from current presentation. Not original evidence."
     },
     {
       "id": "E14",

@@ -69,9 +69,9 @@
     {
       "id": "F05",
       "title": "Scope deviation",
-      "observation": "Archived search result falls outside the stated domain scope; excluded from the assessment.",
+      "observation": "Archived search result fell outside the stated domain scope; E13 now contains a replacement marker, not original evidence.",
       "confidence": "limited",
-      "limitations": "No confirmation of ownership, access, exposure, compromise, exploitation or incident.",
+      "limitations": "The result is excluded from assessment; the marker cannot establish ownership, access, exposure, compromise, exploitation or incident.",
       "proposed_action": "Stop out-of-scope investigation; restrict evidence and escalate privately if applicable.",
       "evidence_ids": [
         "E13"
