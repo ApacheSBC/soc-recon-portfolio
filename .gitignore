@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+ci-evidence/
+.DS_Store
+.env
+.env.*

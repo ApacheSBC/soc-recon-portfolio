@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "case_reference": "SOC-RECON-2026-04",
+  "observation_period": "April 2026",
+  "retrospective_date": "2026-12-25",
+  "disposition": "educational assessment; no confirmed incident",
+  "findings": [
+    {
+      "id": "F01",
+      "title": "Registration and DNSSEC",
+      "observation": "Registration capture includes creation year, nameserver and prohibited-change status fields and signed delegation.",
+      "confidence": "higher",
+      "limitations": "Historical fields; not proof of validated DNS responses or current registration.",
+      "proposed_action": "Verify registration and DNSSEC through authorised procedures.",
+      "evidence_ids": [
+        "E05A",
+        "E05B"
+      ]
+    },
+    {
+      "id": "F02",
+      "title": "Connectivity and address observations",
+      "observation": "Notes report interface check, successful ping, saved output and multiple address observations.",
+      "confidence": "moderate",
+      "limitations": "Multiple answers do not establish load balancing or origin topology.",
+      "proposed_action": "Record time, resolver, observed record and TTL; correlate with approved inventory.",
+      "evidence_ids": [
+        "E02",
+        "E03",
+        "E04",
+        "E06A",
+        "E06B",
+        "E07",
+        "E08",
+        "E09",
+        "E10"
+      ]
+    },
+    {
+      "id": "F03",
+      "title": "Mail and DNS record interpretation",
+      "observation": "Notes report an MX response and NS/SOA information plus third-party mail-policy indicators.",
+      "confidence": "moderate",
+      "limitations": "Exact null-MX semantics and operational mail flow are not established.",
+      "proposed_action": "Verify authoritative records and operational evidence in an authorised case.",
+      "evidence_ids": [
+        "E06A",
+        "E06B",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E17",
+        "E18"
+      ]
+    },
+    {
+      "id": "F04",
+      "title": "Historical scoped search results",
+      "observation": "Two example-domain searches reportedly returned no results.",
+      "confidence": "limited",
+      "limitations": "Search visibility is incomplete and does not demonstrate absence of exposure.",
+      "proposed_action": "Use approved asset inventories and configuration review.",
+      "evidence_ids": [
+        "E11",
+        "E12"
+      ]
+    },
+    {
+      "id": "F05",
+      "title": "Scope deviation",
+      "observation": "Archived search result falls outside the stated domain scope; excluded from the assessment.",
+      "confidence": "limited",
+      "limitations": "No confirmation of ownership, access, exposure, compromise, exploitation or incident.",
+      "proposed_action": "Stop out-of-scope investigation; restrict evidence and escalate privately if applicable.",
+      "evidence_ids": [
+        "E13"
+      ]
+    },
+    {
+      "id": "F06",
+      "title": "Historical third-party site report",
+      "observation": "Notes describe hosting and technology indicators in a third-party report.",
+      "confidence": "moderate",
+      "limitations": "No independent proof of origin concealment, tracker absence, hardening or present configuration.",
+      "proposed_action": "Correlate with authorised asset records and verified configuration evidence.",
+      "evidence_ids": [
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ]
+    },
+    {
+      "id": "F07",
+      "title": "People-search scope and privacy",
+      "observation": "People-search and directory sites were visited; notes describe inaccessible or paywalled features.",
+      "confidence": "limited",
+      "limitations": "Landing/loading pages do not establish identity verification or legal authority to investigate individuals.",
+      "proposed_action": "Do not pursue individuals without legitimate and approved purpose; minimise collection.",
+      "evidence_ids": [
+        "E21",
+        "E22",
+        "E23"
+      ]
+    }
+  ]
+}
