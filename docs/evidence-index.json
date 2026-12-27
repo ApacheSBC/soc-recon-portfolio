@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "evidence": [
+    {
+      "id": "D02",
+      "path": "Recon/Performing Reconnaissance - SOC Project.pdf",
+      "git_blob_sha": "1a75de9f77dea6426d07ec2832b3d28795075eed",
+      "kind": "document",
+      "status": "mislabelled_historical",
+      "note": "Original PDF is an export-instructions screenshot, not the case-study report"
+    },
+    {
+      "id": "D01",
+      "path": "Recon/Performing_Reconnaissance_SOC_Project.docx",
+      "git_blob_sha": "4d3718b9091243fa047095837f37b4cb7a4ec637",
+      "kind": "document",
+      "status": "historical",
+      "note": "Original working document; placeholders rather than embedded screenshots"
+    },
+    {
+      "id": "E01",
+      "path": "Recon/Screenshots/01_environment_setup_kali_upgraded.png",
+      "git_blob_sha": "ad89584ad7bccc91fbf3ecab2562fe5106f3f3aa",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Kali environment setup"
+    },
+    {
+      "id": "E02",
+      "path": "Recon/Screenshots/02_ip_address_eth0.png",
+      "git_blob_sha": "f16757fe89f19b9914bff1a3e0faca85b6b2b6c8",
+      "kind": "screenshot",
+      "status": "restricted_historical",
+      "note": "Interface capture; local metadata"
+    },
+    {
+      "id": "E03",
+      "path": "Recon/Screenshots/03_ping_example_com.png",
+      "git_blob_sha": "380a7ca3ac03c7b0ee616d109a25dfaccf870e47",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Direct connectivity check"
+    },
+    {
+      "id": "E04",
+      "path": "Recon/Screenshots/04_ping_saved_to_file.png",
+      "git_blob_sha": "81df7030685b32c0ae048aaaa81312bf4eba97d8",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Saved connectivity output; raw text absent"
+    },
+    {
+      "id": "E05A",
+      "path": "Recon/Screenshots/05_whois_results_a.png",
+      "git_blob_sha": "5e03141d5adad6fa5110e347df579aadf83d89a4",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Registration capture A"
+    },
+    {
+      "id": "E05B",
+      "path": "Recon/Screenshots/05_whois_results_b.png",
+      "git_blob_sha": "8e6b98ded9e5baafa1fb638c844c7a5ae3167da6",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Registration capture B"
+    },
+    {
+      "id": "E06A",
+      "path": "Recon/Screenshots/06_nslookup_a.png",
+      "git_blob_sha": "f910dcf418cdf1f0a23a3385538c97c68b7efafb",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "DNS lookup A"
+    },
+    {
+      "id": "E06B",
+      "path": "Recon/Screenshots/06_nslookup_b.png",
+      "git_blob_sha": "d13b9b33588bd7b4d4f86ee28c999436e9233f78",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "DNS lookup B"
+    },
+    {
+      "id": "E07",
+      "path": "Recon/Screenshots/07_dig_local_dns.png",
+      "git_blob_sha": "41887d475a9873f325b4672b2c84f7bd46af62f5",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Local resolver capture"
+    },
+    {
+      "id": "E08",
+      "path": "Recon/Screenshots/08_dig_google_dns_a.png",
+      "git_blob_sha": "31b1a6a5dea68de0d1b5836622a05be25844a933",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Public resolver capture A"
+    },
+    {
+      "id": "E09",
+      "path": "Recon/Screenshots/09_dig_google_dns_b.png",
+      "git_blob_sha": "b830a2261d0a1aafd7e980704639ce2d9a7a8664",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Public resolver capture B"
+    },
+    {
+      "id": "E10",
+      "path": "Recon/Screenshots/10_dig_google_dns_c.png",
+      "git_blob_sha": "b3f3c68487fd656594d231db0e789bdec5082ccf",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Public resolver capture C"
+    },
+    {
+      "id": "E11",
+      "path": "Recon/Screenshots/11_google_dork_robots.png",
+      "git_blob_sha": "e8c32d3831cd61f56977ed7efc9a20338b3da725",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Historical scoped negative search result"
+    },
+    {
+      "id": "E12",
+      "path": "Recon/Screenshots/12_google_dork_password.png",
+      "git_blob_sha": "71141600a31e22a42d4f7901432dd0be22409c23",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Historical scoped negative search result"
+    },
+    {
+      "id": "E13",
+      "path": "Recon/Screenshots/13_google_dork_cfg.png",
+      "git_blob_sha": "469c127c86ecb2f6bf48e3070fce1a0e9662fd9d",
+      "kind": "evidence-marker",
+      "status": "redacted_replacement",
+      "note": "Newly generated evidence marker; original screenshot withheld from current presentation. Not original evidence."
+    },
+    {
+      "id": "E14",
+      "path": "Recon/Screenshots/14_netcraft_search.png",
+      "git_blob_sha": "214b3d10025da3347c82a49ae7c530c31d2bdaeb",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Third-party site report search"
+    },
+    {
+      "id": "E15",
+      "path": "Recon/Screenshots/15_netcraft_background_network.png",
+      "git_blob_sha": "b37d98bdec9bed8b78e05743b199744c492d32db",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Third-party report background/network"
+    },
+    {
+      "id": "E16",
+      "path": "Recon/Screenshots/16_netcraft_network_detail.png",
+      "git_blob_sha": "2614a95f9c3277379b583d36afe80e051da7d5d1",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Third-party report network details"
+    },
+    {
+      "id": "E17",
+      "path": "Recon/Screenshots/17_netcraft_ipv6_ssl_spf.png",
+      "git_blob_sha": "7178dcaade14cf66a58a3aab1a5a6d049ca47731",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Third-party report IPv6/TLS/mail indicators"
+    },
+    {
+      "id": "E18",
+      "path": "Recon/Screenshots/18_netcraft_dmarc.pn.png",
+      "git_blob_sha": "321b887f4822aed45259d5cb91969e9d4c5f0675",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Third-party report mail-policy indicator"
+    },
+    {
+      "id": "E19",
+      "path": "Recon/Screenshots/19_netcraft_site_technology.png",
+      "git_blob_sha": "7afd1d62f71fe97eb5ddbd5d30def4c6763eb18c",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Third-party report technology"
+    },
+    {
+      "id": "E20",
+      "path": "Recon/Screenshots/20_netcraft_technology_detail.png",
+      "git_blob_sha": "a45fa73e6e9ffda872619e9c47ff00d9b2862dd6",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Third-party report technology detail"
+    },
+    {
+      "id": "E21",
+      "path": "Recon/Screenshots/21_peekyou_homepage.png",
+      "git_blob_sha": "2bb924acfc0bdb7697c20cf81cf4369ddef3fc42",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "People-search landing page only"
+    },
+    {
+      "id": "E22",
+      "path": "Recon/Screenshots/22_searchsystems_homepage.png",
+      "git_blob_sha": "c6e612b61ea186b7bf2e39777103058680a6fe18",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "Directory landing page only"
+    },
+    {
+      "id": "E23",
+      "path": "Recon/Screenshots/23_beenverified_loading.png",
+      "git_blob_sha": "b38c84650a75b683bbbd8d896f1b7d105cd73e3b",
+      "kind": "screenshot",
+      "status": "historical",
+      "note": "People-search loading screen only"
+    }
+  ]
+}
